@@ -2,7 +2,7 @@ module github.com/librescoot/eventbus
 
 go 1.25.7
 
-require github.com/librescoot/redis-ipc v0.15.5-0.20261111175103-0bca8184dc69
+require github.com/librescoot/redis-ipc v0.16.0
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
